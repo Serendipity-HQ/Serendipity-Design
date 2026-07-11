@@ -24,13 +24,13 @@ export const LANE_LABELS: Record<string, string> = {
 }
 
 export const LANE_COLORS: Record<string, string> = {
-  passion: 'bg-terracotta/10 text-terracotta border-terracotta/20',
-  growth: 'bg-teal/10 text-teal border-teal/20',
-  surprise: 'bg-amber/10 text-amber border-amber/20',
+  passion: 'bg-coral/18 text-cream border-coral/25',
+  growth: 'bg-sage/18 text-cream border-sage/25',
+  surprise: 'bg-sky/18 text-cream border-sky/25',
 }
 
 export const LANE_DOT_COLORS: Record<string, string> = {
   passion: 'bg-terracotta',
   growth: 'bg-teal',
-  surprise: 'bg-amber',
+  surprise: 'bg-cobalt',
 }
