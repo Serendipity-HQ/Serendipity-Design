@@ -1,0 +1,17 @@
+{
+  "name": "@serendipity-hq/design",
+  "version": "0.1.0",
+  "description": "Serendipity design language: theme tokens, global styles, shared types, and product vocabulary",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Serendipity-HQ/Serendipity-Design.git"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./globals.css": "./src/globals.css"
+  },
+  "files": [
+    "src"
+  ]
+}
